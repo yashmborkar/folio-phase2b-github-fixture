@@ -1,0 +1,8 @@
+User-agent: FolioBot
+Allow: /
+Disallow: /stockroom.html
+
+User-agent: *
+Disallow: /
+
+Sitemap: https://folio-seo-test-site.vercel.app/sitemap.xml
