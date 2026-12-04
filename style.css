@@ -1,0 +1,15 @@
+body {
+  max-width: 42rem;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  font: 1rem/1.55 system-ui, sans-serif;
+  color: #17281e;
+  background: #fff;
+}
+a {
+  color: #175538;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
